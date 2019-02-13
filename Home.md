@@ -1,6 +1,6 @@
 ## ECO32 Linux Port
 This is the official Linux port for the ECO32.
-It was ported as a part of my currently ongoing bachelor degree and to this date
+It was ported as a part of my bachelor degree and to this date
 is functional and can be compiled and run inside the available simulator.
 
 If you have any questions (or are eager to contribute to this
